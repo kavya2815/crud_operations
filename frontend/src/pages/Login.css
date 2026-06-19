@@ -1,0 +1,249 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.loginContainer{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#2563EB,#1E3A8A);
+
+}
+
+.loginCard{
+
+    width:420px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+    animation:fade .6s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.loginLogo{
+
+width:70px;
+
+height:70px;
+
+margin:auto;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:35px;
+
+background:#2563EB;
+
+color:white;
+
+border-radius:50%;
+
+margin-bottom:20px;
+
+}
+
+.loginCard h1{
+
+text-align:center;
+
+font-size:28px;
+
+color:#1E293B;
+
+margin-bottom:10px;
+
+}
+
+.loginCard p{
+
+text-align:center;
+
+color:#64748B;
+
+margin-bottom:30px;
+
+}
+
+.loginCard label{
+
+display:block;
+
+margin-top:15px;
+
+margin-bottom:6px;
+
+font-weight:bold;
+
+color:#334155;
+
+}
+
+.loginCard input[type=email],
+.loginCard input[type=password],
+.loginCard input[type=text]{
+
+width:100%;
+
+padding:14px;
+
+border:1px solid #CBD5E1;
+
+border-radius:10px;
+
+outline:none;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+.loginCard input:focus{
+
+border-color:#2563EB;
+
+}
+
+.rememberRow{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-top:15px;
+
+margin-bottom:20px;
+
+font-size:14px;
+
+}
+
+.showBtn{
+
+background:none;
+
+border:none;
+
+cursor:pointer;
+
+color:#2563EB;
+
+font-weight:bold;
+
+}
+
+.loginBtn{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+background:#2563EB;
+
+color:white;
+
+font-size:17px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.loginBtn:hover{
+
+background:#1D4ED8;
+
+}
+
+.registerLink{
+
+margin-top:25px;
+
+text-align:center;
+
+color:#64748B;
+
+}
+
+.registerLink span{
+
+margin-left:5px;
+
+color:#2563EB;
+
+cursor:pointer;
+
+font-weight:bold;
+
+}
+
+.registerLink span:hover{
+
+text-decoration:underline;
+
+}
+
+@media(max-width:500px){
+
+.loginCard{
+
+width:90%;
+
+padding:30px;
+
+}
+
+.loginCard h1{
+
+font-size:22px;
+
+}
+
+}
